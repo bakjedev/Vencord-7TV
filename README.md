@@ -17,4 +17,4 @@ pnpm inject
 Then restart Discord.
 
 ### Updating
-`git pull` in both the `Vencord` folder and `src/userplugins/sevenTVEmotes`, then `pnpm install --frozen-lockfile`, `pnpm build`, and restart Discord.
+`git pull` in both the `Vencord` folder and `src/userplugins/sevenTVEmotes`, then `pnpm install --frozen-lockfile`, `pnpm build`, `pnpm inject`, and restart Discord.
